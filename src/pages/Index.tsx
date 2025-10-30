@@ -7,6 +7,7 @@ import Menu from "@/components/Menu";
 import Gallery from "@/components/Gallery";
 import Features from "@/components/Features";
 import Contact from "@/components/Contact";
+import FloatingBookButton from "@/components/FloatingBookButton";
 
 const Index = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -26,6 +27,7 @@ const Index = () => {
       
       <div className="min-h-screen">
         <Navigation />
+        <FloatingBookButton />
         
         <main>
           <div id="home">
